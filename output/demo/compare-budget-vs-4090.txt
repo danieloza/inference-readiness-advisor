@@ -1,0 +1,19 @@
+                      Profile Comparison (coding-copilot)                      
++-----------------------------------------------------------------------------+
+| Field           | budget-laptop               | workstation-4090            |
+|-----------------+-----------------------------+-----------------------------|
+| Overall score   | 61                          | 89                          |
+| Tier            | capable                     | excellent                   |
+| Device class    | entry local inference       | gpu-first inference box     |
+|                 | machine                     |                             |
+| Top plan        | llama.cpp + Qwen 2.5 Coder  | vLLM + Qwen 2.5 14B         |
+|                 | 7B Instruct                 | Instruct                    |
+| Main bottleneck | No strong GPU path          | none                        |
+|                 | detected, so most plans are |                             |
+|                 | CPU-bound and slower.       |                             |
+| Hosted guidance | Local inference is viable   | Local inference is credible |
+|                 | for coding, but hosted      | for coding on this machine; |
+|                 | inference still wins on     | hosted inference is         |
+|                 | convenience and scale.      | optional rather than        |
+|                 |                             | mandatory.                  |
++-----------------------------------------------------------------------------+

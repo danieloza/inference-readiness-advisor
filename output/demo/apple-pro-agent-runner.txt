@@ -1,0 +1,94 @@
++----------------------------- Operator Summary ------------------------------+
+| MLX with Qwen 2.5 14B Instruct at Q4_K_M                                    |
+| Fit confidence: high | Latency: fast                                        |
+| Best for: agentic workloads on this machine.                                |
++-----------------------------------------------------------------------------+
+
+                     Machine Profile                     
++-------------------------------------------------------+
+| Field             | Value                             |
+|-------------------+-----------------------------------|
+| OS                | Darwin                            |
+| Architecture      | arm64                             |
+| CPU               | Apple M3 Pro                      |
+| Cores             | 12 physical / 12 logical          |
+| RAM               | 36.0 GB total / 30.0 GB available |
+| GPU               | No discrete GPU detected          |
+| Device class      | unified-memory workstation        |
+| Overall readiness | 88/100                            |
+| Readiness tier    | excellent                         |
+| Scenario          | agent-runner                      |
++-------------------------------------------------------+
+
+                               Recommended Plans                               
++-----------------------------------------------------------------------------+
+| Runtime | Model          | Quant  | Score | Fit  | Latency | Memory         |
+|---------+----------------+--------+-------+------+---------+----------------|
+| MLX     | Qwen 2.5 14B   | Q4_K_M | 88    | high | fast    | 11.3 / 21.9 GB |
+|         | Instruct       |        |       |      |         |                |
+| MLX     | Phi-4 14B      | Q4_K_M | 88    | high | fast    | 11.3 / 21.9 GB |
+| MLX     | DeepSeek R1    | Q4_K_M | 88    | high | fast    | 11.3 / 21.9 GB |
+|         | Distill Qwen   |        |       |      |         |                |
+|         | 14B            |        |       |      |         |                |
+| MLX     | Qwen 2.5 Coder | Q4_K_M | 88    | high | fast    | 11.3 / 21.9 GB |
+|         | 14B Instruct   |        |       |      |         |                |
+| Ollama  | Qwen 2.5 14B   | Q4_K_M | 86    | high | slow    | 11.7 / 22.7 GB |
+|         | Instruct       |        |       |      |         |                |
++-----------------------------------------------------------------------------+
+
+                               Runtime Detection                               
++-----------------------------------------------------------------------------+
+| Runtime   | Status              | Evidence            | Install hint        |
+|-----------+---------------------+---------------------+---------------------|
+| Ollama    | not-installed       | no known executable | Install from        |
+|           |                     | found on PATH       | https://ollama.com? |
+|           |                     |                     | and verify with     |
+|           |                     |                     | `ollama --version`. |
+| llama.cpp | not-installed       | no known executable | Install llama.cpp   |
+|           |                     | found on PATH       | binaries or build   |
+|           |                     |                     | from source, then   |
+|           |                     |                     | expose              |
+|           |                     |                     | `llama-server` or   |
+|           |                     |                     | `llama-cli` on      |
+|           |                     |                     | PATH.               |
+| LM Studio | not-installed       | no known executable | Install LM Studio   |
+|           |                     | found on PATH       | desktop app and     |
+|           |                     |                     | optional CLI        |
+|           |                     |                     | tooling if you want |
+|           |                     |                     | shell-driven        |
+|           |                     |                     | workflows.          |
+| MLX       | not-installed       | no known executable | Install `mlx-lm` on |
+|           |                     | found on PATH       | Apple Silicon with  |
+|           |                     |                     | `python -m pip      |
+|           |                     |                     | install mlx-lm`.    |
+| vLLM      | unsupported-on-thi? | recommended only on | Install vLLM on a   |
+|           |                     | Linux               | Linux NVIDIA box    |
+|           |                     |                     | with                |
+|           |                     |                     | CUDA-compatible     |
+|           |                     |                     | drivers and `python |
+|           |                     |                     | -m pip install      |
+|           |                     |                     | vllm`.              |
++-----------------------------------------------------------------------------+
+
++---------------------------- Available runtimes -----------------------------+
+| - Ollama                                                                    |
+| - llama.cpp                                                                 |
+| - LM Studio                                                                 |
+| - MLX                                                                       |
++-----------------------------------------------------------------------------+
++-------------------------------- Bottlenecks --------------------------------+
+| - none                                                                      |
++-----------------------------------------------------------------------------+
++------------------------------ Upgrade advice -------------------------------+
+| - This machine is already viable for local work. Next gains come from       |
+| faster storage and cleaner runtime setup.                                   |
++-----------------------------------------------------------------------------+
++--------------------------- Hosted recommendation ---------------------------+
+| - Local inference is credible for agentic on this machine; hosted inference |
+| is optional rather than mandatory.                                          |
++-----------------------------------------------------------------------------+
++-------------------------------- Next steps ---------------------------------+
+| - Start with MLX and Qwen 2.5 14B Instruct at Q4_K_M for agentic.           |
+| - Install MLX first; it is currently not-installed.                         |
+| - Install `mlx-lm` on Apple Silicon with `python -m pip install mlx-lm`.    |
++-----------------------------------------------------------------------------+

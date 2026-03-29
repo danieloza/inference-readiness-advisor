@@ -1,0 +1,99 @@
++----------------------------- Operator Summary ------------------------------+
+| llama.cpp with Qwen 2.5 Coder 7B Instruct at Q4_K_M                         |
+| Fit confidence: high | Latency: moderate                                    |
+| Best for: coding workloads on this machine.                                 |
++-----------------------------------------------------------------------------+
+
+                     Machine Profile                     
++-------------------------------------------------------+
+| Field             | Value                             |
+|-------------------+-----------------------------------|
+| OS                | Windows                           |
+| Architecture      | amd64                             |
+| CPU               | Ryzen 5 5600H                     |
+| Cores             | 6 physical / 12 logical           |
+| RAM               | 16.0 GB total / 11.5 GB available |
+| GPU               | No discrete GPU detected          |
+| Device class      | entry local inference machine     |
+| Overall readiness | 61/100                            |
+| Readiness tier    | capable                           |
+| Scenario          | coding-copilot                    |
++-------------------------------------------------------+
+
+                               Recommended Plans                               
++-----------------------------------------------------------------------------+
+| Runtime   | Model        | Quant  | Score | Fit    | Latency  | Memory      |
+|-----------+--------------+--------+-------+--------+----------+-------------|
+| llama.cpp | Qwen 2.5     | Q4_K_M | 61    | high   | moderate | 6.6 / 8.3   |
+|           | Coder 7B     |        |       |        |          | GB          |
+|           | Instruct     |        |       |        |          |             |
+| Ollama    | Qwen 2.5     | Q4_K_M | 60    | medium | moderate | 6.6 / 7.3   |
+|           | Coder 7B     |        |       |        |          | GB          |
+|           | Instruct     |        |       |        |          |             |
+| LM Studio | Qwen 2.5     | Q4_K_M | 58    | medium | moderate | 6.6 / 7.3   |
+|           | Coder 7B     |        |       |        |          | GB          |
+|           | Instruct     |        |       |        |          |             |
+| llama.cpp | Ministral 8B | Q4_K_M | 55    | medium | moderate | 7.4 / 8.3   |
+|           | Instruct     |        |       |        |          | GB          |
+| llama.cpp | Qwen 2.5 7B  | Q4_K_M | 54    | high   | moderate | 6.6 / 8.3   |
+|           | Instruct     |        |       |        |          | GB          |
++-----------------------------------------------------------------------------+
+
+                               Runtime Detection                               
++-----------------------------------------------------------------------------+
+| Runtime   | Status              | Evidence            | Install hint        |
+|-----------+---------------------+---------------------+---------------------|
+| Ollama    | not-installed       | no known executable | Install from        |
+|           |                     | found on PATH       | https://ollama.com? |
+|           |                     |                     | and verify with     |
+|           |                     |                     | `ollama --version`. |
+| llama.cpp | not-installed       | no known executable | Install llama.cpp   |
+|           |                     | found on PATH       | binaries or build   |
+|           |                     |                     | from source, then   |
+|           |                     |                     | expose              |
+|           |                     |                     | `llama-server` or   |
+|           |                     |                     | `llama-cli` on      |
+|           |                     |                     | PATH.               |
+| LM Studio | not-installed       | no known executable | Install LM Studio   |
+|           |                     | found on PATH       | desktop app and     |
+|           |                     |                     | optional CLI        |
+|           |                     |                     | tooling if you want |
+|           |                     |                     | shell-driven        |
+|           |                     |                     | workflows.          |
+| MLX       | unsupported-on-thi? | requires Apple      | Install `mlx-lm` on |
+|           |                     | Silicon             | Apple Silicon with  |
+|           |                     |                     | `python -m pip      |
+|           |                     |                     | install mlx-lm`.    |
+| vLLM      | unsupported-on-thi? | recommended only on | Install vLLM on a   |
+|           |                     | Linux               | Linux NVIDIA box    |
+|           |                     |                     | with                |
+|           |                     |                     | CUDA-compatible     |
+|           |                     |                     | drivers and `python |
+|           |                     |                     | -m pip install      |
+|           |                     |                     | vllm`.              |
++-----------------------------------------------------------------------------+
+
++---------------------------- Available runtimes -----------------------------+
+| - Ollama                                                                    |
+| - llama.cpp                                                                 |
+| - LM Studio                                                                 |
++-----------------------------------------------------------------------------+
++-------------------------------- Bottlenecks --------------------------------+
+| - No strong GPU path detected, so most plans are CPU-bound and slower.      |
++-----------------------------------------------------------------------------+
++------------------------------ Upgrade advice -------------------------------+
+| - A 12-16 GB NVIDIA GPU would unlock much stronger coding and agentic       |
+| plans.                                                                      |
+| - 32 GB system RAM is a meaningful breakpoint for smoother 7B-14B local     |
+| workflows.                                                                  |
++-----------------------------------------------------------------------------+
++--------------------------- Hosted recommendation ---------------------------+
+| - Local inference is viable for coding, but hosted inference still wins on  |
+| convenience and scale.                                                      |
++-----------------------------------------------------------------------------+
++-------------------------------- Next steps ---------------------------------+
+| - Start with llama.cpp and Qwen 2.5 Coder 7B Instruct at Q4_K_M for coding. |
+| - Install llama.cpp first; it is currently not-installed.                   |
+| - Install llama.cpp binaries or build from source, then expose              |
+| `llama-server` or `llama-cli` on PATH.                                      |
++-----------------------------------------------------------------------------+

@@ -1,0 +1,18 @@
+                                 Doctor Checks                                 
++-----------------------------------------------------------------------------+
+| Check                   | Verdict | Detail                                  |
+|-------------------------+---------+-----------------------------------------|
+| Readiness tier          | pass    | capable                                 |
+| Recommendation coverage | pass    | llama.cpp + Qwen 2.5 Coder 7B Instruct  |
+| Installed runtime       | warn    | none detected                           |
+| Hosted fallback         | pass    | Local inference is viable for coding,   |
+|                         |         | but hosted inference still wins on      |
+|                         |         | convenience and scale.                  |
++-----------------------------------------------------------------------------+
+
++-------------------------------- Next steps ---------------------------------+
+| - Start with llama.cpp and Qwen 2.5 Coder 7B Instruct at Q4_K_M for coding. |
+| - Install llama.cpp first; it is currently not-installed.                   |
+| - Install llama.cpp binaries or build from source, then expose              |
+| `llama-server` or `llama-cli` on PATH.                                      |
++-----------------------------------------------------------------------------+

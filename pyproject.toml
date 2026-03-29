@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inference-readiness-advisor"
+version = "0.1.0"
+description = "Hardware-aware local inference planner for model, quantization, and runtime strategy."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "psutil>=7.1,<8.0",
+  "pydantic>=2.11,<3.0",
+  "rich>=14.1,<15.0",
+  "typer>=0.17,<1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.4,<9.0",
+]
+
+[project.scripts]
+ira = "inference_readiness_advisor.cli:main"
+inference-readiness = "inference_readiness_advisor.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
